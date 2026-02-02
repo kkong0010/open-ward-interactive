@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Open Ward</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+        .mono-text {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        /* Hide scrollbar for cleaner look */
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+    </style>
+</head>
+<body class="h-screen flex flex-col max-w-md mx-auto bg-gray-100 overflow-hidden shadow-2xl border-x border-gray-200">
+
+    <!-- Header -->
+    <header class="pt-6 pb-2 px-6 flex justify-between items-end bg-gray-100 z-10 shrink-0">
+        <div>
+            <div class="flex items-center gap-2 mb-1">
+                <div class="w-2 h-2 rounded-full bg-black"></div>
+                <span class="text-[10px] tracking-[0.2em] text-gray-500 uppercase">Ward Protocol</span>
+            </div>
+            <h1 class="text-xl font-medium text-gray-900 tracking-tight">The Open Ward</h1>
+        </div>
+        <div class="flex flex-col items-end">
+             <div class="flex gap-1 mb-2">
+                 <span class="text-[9px] text-gray-400 font-bold uppercase tracking-wider underline decoration-1 underline-offset-4">Stream</span>
+                 <span class="text-[9px] text-gray-400 font-bold uppercase tracking-wider">/</span>
+                 <span class="text-[9px] text-gray-300 font-bold uppercase tracking-wider">Focus</span>
+                 <span class="text-[9px] text-gray-300 font-bold uppercase tracking-wider">/</span>
+                 <span class="text-[9px] text-gray-300 font-bold uppercase tracking-wider">Pair</span>
+             </div>
+             <div class="flex items-center gap-2">
+                 <span class="text-gray-400 text-xs">((o))</span>
+                 <div class="text-right">
+                     <div class="text-[9px] text-gray-400 uppercase tracking-wider">Identity</div>
+                     <div class="text-xs font-medium">Patient_Zero</div>
+                 </div>
+                 <div class="w-8 h-8 rounded-full bg-gray-300 overflow-hidden border border-white shadow-sm">
+                     <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=PatientZero&backgroundColor=e5e7eb" alt="Profile" class="w-full h-full object-cover opacity-80 mix-blend-multiply">
+                 </div>
+             </div>
+        </div>
+    </header>
+
+    <!-- Chat Stream -->
+    <main class="flex-1 overflow-y-auto px-4 py-4 relative space-y-6" id="chat-container">
+        <!-- Connecting Line -->
+        <div class="absolute left-[36px] top-4 bottom-16 w-[1px] bg-gray-200 z-0"></div>
+
+        <!-- Card 1 -->
+        <div class="relative z-10 pl-8">
+            <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-50/50">
+                <div class="flex justify-between items-center mb-3">
+                    <div class="flex items-center gap-2">
+                        <span class="mono-text text-[10px] tracking-widest text-gray-400 uppercase">GHOST_01</span>
+                        <div class="flex gap-1">
+                            <div class="w-1 h-1 rounded-full bg-gray-200"></div>
+                            <div class="w-1 h-1 rounded-full bg-gray-200"></div>
+                        </div>
+                    </div>
+                    <span class="mono-text text-[10px] text-gray-300">15:46</span>
+                </div>
+                <p class="text-gray-800 text-[15px] leading-relaxed font-light">
+                    The city lights are too bright tonight. I can't sleep.
+                </p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="relative z-10 pl-8">
+            <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-50/50">
+                <div class="flex justify-between items-center mb-3">
+                    <div class="flex items-center gap-2">
+                        <span class="mono-text text-[10px] tracking-widest text-gray-400 uppercase">NEON_DRIFTER</span>
+                        <div class="flex gap-1">
+                            <div class="w-1 h-1 rounded-full bg-gray-200"></div>
+                            <div class="w-1 h-1 rounded-full bg-gray-200"></div>
+                            <div class="w-1 h-1 rounded-full bg-gray-200"></div>
+                            <div class="w-1 h-1 rounded-full bg-gray-200"></div>
+                            <div class="w-1 h-1 rounded-full bg-gray-200"></div>
+                        </div>
+                    </div>
+                    <span class="mono-text text-[10px] text-gray-300">15:47</span>
+                </div>
+                <p class="text-gray-800 text-[15px] leading-relaxed font-light">
+                    Just embrace the insomnia. It is when the truth comes out.
+                </p>
+                <div class="flex justify-end gap-3 mt-3 opacity-30">
+                     <!-- Icons placeholders -->
+                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 (System) -->
+        <div class="relative z-10 pl-8">
+            <div class="bg-white/80 rounded-2xl p-5 shadow-sm border border-gray-50/50 backdrop-blur-sm">
+                 <div class="flex justify-between items-center mb-3">
+                    <div class="flex items-center gap-2">
+                        <span class="mono-text text-[10px] tracking-widest text-gray-400 uppercase">NURSE_AI_V3</span>
+                    </div>
+                    <span class="mono-text text-[10px] text-gray-300">15:49</span>
+                </div>
+                <p class="text-gray-600 text-[13px] leading-relaxed">
+                    NIGHTLY ROUNDS: Ward lights dimmed. Speak freely, but keep the noise down.
+                </p>
+            </div>
+        </div>
+
+         <!-- Card 4 -->
+         <div class="relative z-10 pl-8">
+            <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-50/50">
+                <div class="flex justify-between items-center mb-3">
+                    <div class="flex items-center gap-2">
+                        <span class="mono-text text-[10px] tracking-widest text-gray-400 uppercase">SILENT_ECHO</span>
+                         <div class="flex gap-1">
+                            <div class="w-1 h-1 rounded-full bg-gray-200"></div>
+                            <div class="w-1 h-1 rounded-full bg-gray-200"></div>
+                             <div class="w-1 h-1 rounded-full bg-gray-200"></div>
+                            <div class="w-1 h-1 rounded-full bg-gray-200"></div>
+                            <div class="w-1 h-1 rounded-full bg-gray-200"></div>
+                            <span class="text-[8px] text-gray-300 leading-none">+7</span>
+                        </div>
+                    </div>
+                    <span class="mono-text text-[10px] text-gray-300">15:54</span>
+                </div>
+                <p class="text-gray-800 text-[16px] leading-snug font-normal">
+                    Anyone else feel like they are just an NPC in someone else's game?
+                </p>
+            </div>
+        </div>
+
+        <div class="h-20" id="spacer"></div> <!-- Spacer for input -->
+
+    </main>
+
+    <!-- Input Area -->
+    <div class="p-4 bg-gray-100 z-20 shrink-0">
+        <div class="bg-white rounded-full p-1 pl-4 pr-2 shadow-lg shadow-gray-200/50 flex items-center gap-3 border border-gray-100">
+             <div class="flex flex-col">
+                 <span class="mono-text text-[9px] tracking-widest text-gray-400 uppercase">VOID_WALKER</span>
+             </div>
+             <div class="w-[1px] h-4 bg-gray-200"></div>
+             <div class="w-1.5 h-1.5 rounded-full bg-black animate-pulse"></div>
+             <input type="text" id="message-input" placeholder="ENTER THOUGHTS..." class="flex-1 bg-transparent border-none focus:ring-0 text-sm mono-text placeholder-gray-300 text-gray-700 outline-none h-10">
+             <span class="text-[10px] text-gray-300 mono-text" id="current-time">16:01</span>
+        </div>
+    </div>
+
+    <script>
+        const chatContainer = document.getElementById('chat-container');
+        const messageInput = document.getElementById('message-input');
+        const currentTimeSpan = document.getElementById('current-time');
+        const spacer = document.getElementById('spacer');
+
+        function getCurrentTime() {
+            const now = new Date();
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            return `${hours}:${minutes}`;
+        }
+
+        function updateCurrentTime() {
+            currentTimeSpan.textContent = getCurrentTime();
+        }
+
+        function createMessageCard(message, time) {
+            const card = document.createElement('div');
+            card.className = 'relative z-10 pl-8';
+            card.innerHTML = `
+                <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-50/50">
+                    <div class="flex justify-between items-center mb-3">
+                        <div class="flex items-center gap-2">
+                            <span class="mono-text text-[10px] tracking-widest text-gray-400 uppercase">VOID_WALKER</span>
+                        </div>
+                        <span class="mono-text text-[10px] text-gray-300">${time}</span>
+                    </div>
+                    <p class="text-gray-800 text-[15px] leading-relaxed font-light">
+                        ${message}
+                    </p>
+                </div>
+            `;
+            return card;
+        }
+
+        function sendMessage() {
+            const message = messageInput.value.trim();
+            if (!message) return;
+
+            const time = getCurrentTime();
+            const card = createMessageCard(message, time);
+
+            chatContainer.insertBefore(card, spacer);
+            messageInput.value = '';
+            chatContainer.scrollTop = chatContainer.scrollHeight;
+        }
+
+        messageInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+
+        // Update time every second
+        updateCurrentTime();
+        setInterval(updateCurrentTime, 1000);
+    </script>
+
+</body>
+</html>
